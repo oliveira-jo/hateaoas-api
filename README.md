@@ -1,5 +1,5 @@
 # CineMovie Reference Project
->  *This repository aims to provide the Reference project*
+>  *This repository aims to provide the Reference project of using hateaoas*
 
 ## Postman Collection and Environment:
 
